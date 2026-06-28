@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**D1927/D1927** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PREVIEW
 
-Here are some ideas to get you started:
+💫 About Me:
+🔭 I’m currently working on backend development projects and improving my problem-solving skills
+👯 I’m looking to collaborate on backend and open-source projects
+🤝 I’m looking for help with scalable backend systems and best development practices
+🌱 I’m currently learning Backend Development, REST APIs, Databases, and System Design
+💬 Ask me about C++, Data Structures & Algorithms, and Backend Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tech Stack:
+C++ CSS3 HTML5 Java JavaScript Python Heroku Netlify Vercel Render Express.js FastAPI JWT NPM Nodemon NodeJS Socket.io MongoDB MySQL SQLite Redis Postgres Figma Postman
+
+📊 GitHub Stats:
+
+
+
+
+
+

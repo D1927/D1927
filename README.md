@@ -50,15 +50,15 @@
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=D1927&show_icons=true&theme=github_dark&count_private=true&include_all_commits=true"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=deeciphered&show_icons=true&theme=github_dark&count_private=true&include_all_commits=true"/>
 
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=D1927&layout=compact&theme=github_dark"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=deeciphered&layout=compact&theme=github_dark"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=D1927&theme=github-dark&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=deeciphered&theme=github-dark&hide_border=true"/>
 
 </p>
 
